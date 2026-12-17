@@ -54,8 +54,12 @@
   },
   "overrides": {
     "compression": "1.8.2",
-    "source-map-js": "1.2.2"
+    "source-map-js": "1.2.2",
+    "vite": "^8.4.4",
+    "cross-spawn": "^7.1.1",
+    "undici": "^7.30.1",
+    "fast-uri": "^3.1.9",
+    "semver": "^7.8.6"
   },
   "comment": "本 package.json 仅用于开发体验（serve / clean）和 CI 桥接（run-validators.js）。运行时无 Node 依赖，所有令牌、组件、样式均通过 HTML/CSS/JS 直接使用。"
 }
-
