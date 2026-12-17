@@ -3,6 +3,13 @@
 本项目所有显著变更记录于此。格式基于 [Keep a Changelog](https://keepachangelog.com/en/2.0.0/)，
 版本号遵循 [语义化版本 2.0.0](https://semver.org/lang/zh-CN/)（设计系统适配版，见 [docs/VERSIONING.md](./docs/VERSIONING.md)）。
 
+## [2.9.3](https://github.com/cgartlab/edic-design-system/compare/v2.9.2...v2.9.3) (2026-12-17)
+
+
+### 修复
+
+* **deps:** override vite, cross-spawn, undici, fast-uri and semver to patched versions ([#332](https://github.com/cgartlab/edic-design-system/issues/332)) ([090f3b7](https://github.com/cgartlab/edic-design-system/commit/090f3b7f41190b3a487b666f717543f64e0b3a91))
+
 ## [2.9.2](https://github.com/cgartlab/edic-design-system/compare/v2.9.1...v2.9.2) (2026-10-19)
 
 
